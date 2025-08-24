@@ -1,0 +1,17 @@
+# Codeforces 1100 Rating Submissions
+
+| # | Title | Solution | Tags | Submitted |
+|:-:|-------|----------|------|-----------|
+| 13 | [E - Building an Aquarium](https://codeforces.com/contest/1873/problem/E) | [C++23 (GCC 14-64, msys2)](https://codeforces.com/contest/1873/submission/335124744) | `binary search` `sortings` `*1100` | Aug/23/2025 01:22 PM |
+| 12 | [B - Deja Vu](https://codeforces.com/contest/1891/problem/B) | [C++23 (GCC 14-64, msys2)](https://codeforces.com/contest/1891/submission/334612006) | `brute force` `math` `sortings` `*1100` | Aug/20/2025 10:13 AM |
+| 11 | [B - 250 Thousand Tons of TNT](https://codeforces.com/contest/1899/problem/B) | [C++23 (GCC 14-64, msys2)](https://codeforces.com/contest/1899/submission/334366072) | `brute force` `implementation` `number theory` `*1100` | Aug/18/2025 03:24 PM |
+| 10 | [C - Yarik and Array](https://codeforces.com/contest/1899/problem/C) | [C++23 (GCC 14-64, msys2)](https://codeforces.com/contest/1899/submission/334118340) | `dp` `greedy` `two pointers` `*1100` | Aug/16/2025 01:02 AM |
+| 9 | [B - Collecting Game](https://codeforces.com/contest/1904/problem/B) | [C++23 (GCC 14-64, msys2)](https://codeforces.com/contest/1904/submission/333740668) | `binary search` `dp` `greedy` `sortings` `two pointers` `*1100` | Aug/13/2025 10:06 AM |
+| 8 | [C - Quests](https://codeforces.com/contest/1914/problem/C) | [C++23 (GCC 14-64, msys2)](https://codeforces.com/contest/1914/submission/333596326) | `greedy` `math` `*1100` | Aug/12/2025 11:42 AM |
+| 7 | [B - Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | [C++23 (GCC 14-64, msys2)](https://codeforces.com/contest/1917/submission/333460709) | `brute force` `combinatorics` `data structures` `dp` `strings` `*1100` | Aug/11/2025 12:47 AM |
+| 6 | [B - Shrinking Array](https://codeforces.com/contest/2112/problem/B) | [C++23 (GCC 14-64, msys2)](https://codeforces.com/contest/2112/submission/332154683) | `brute force` `greedy` `*1100` | Aug/03/2025 03:32 AM |
+| 5 | [C - Lucky Numbers](https://codeforces.com/contest/630/problem/C) | [C++20 (GCC 13-64)](https://codeforces.com/contest/630/submission/332114344) | `combinatorics` `math` `*1100` | Aug/02/2025 09:17 PM |
+| 4 | [C - Count Good Numbers](https://codeforces.com/contest/2125/problem/C) | [C++23 (GCC 14-64, msys2)](https://codeforces.com/contest/2125/submission/330365049) | `bitmasks` `combinatorics` `math` `number theory` `*1100` | Jul/22/2025 09:21 PM |
+| 3 | [E - The Lakes](https://codeforces.com/contest/1829/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1829/submission/205634688) | `dfs and similar` `dsu` `graphs` `implementation` `*1100` | May/13/2023 12:30 AM |
+| 2 | [E - Negatives and Positives](https://codeforces.com/contest/1791/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1791/submission/204492273) | `dp` `greedy` `sortings` `*1100` | May/05/2023 12:39 AM |
+| 1 | [G1 - Subsequence Addition (Easy Version)](https://codeforces.com/contest/1807/problem/G1) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1807/submission/198266654) | `brute force` `data structures` `dp` `greedy` `implementation` `sortings` `*1100` | Mar/20/2023 12:17 AM |
